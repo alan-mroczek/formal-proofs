@@ -1,0 +1,11 @@
+{
+  "id": "Erdos399.erdos_399.variants.pollack_shapiro",
+  "title": "Erdős 399 — Pollack–Shapiro",
+  "source": "ErdosProblems",
+  "statement": "n! + 1 ≠ x⁴ for all natural n, x",
+  "result_by": "Pollack and Shapiro, 1973",
+  "proved": "2026-11-27",
+  "model": "claude-fable-5-2",
+  "formal_conjectures_commit": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "links": {"open-math-agents": "https://github.com/GuillaumeBAUD-coder/open-math-agents/pull/905"}
+}
